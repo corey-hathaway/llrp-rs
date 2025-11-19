@@ -1,0 +1,13 @@
+[package]
+name = "llrp-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+byteorder = "1.5"
+nom = "7.1"
+tokio = { version = "1.35", features = ["net", "io-util", "sync", "time", "rt", "macros"] }
+
+[build-dependencies]
+quick-xml = { version = "0.31", features = ["serialize"] }
+serde = { version = "1.0", features = ["derive"] }

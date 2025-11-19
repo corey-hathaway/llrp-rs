@@ -1,0 +1,9 @@
+# Build artifacts
+/target/
+
+# Generated code (from build.rs)
+/llrp-rs/src/types.rs
+/llrp-rs/src/decode_helpers.rs
+
+# macOS
+.DS_Store
